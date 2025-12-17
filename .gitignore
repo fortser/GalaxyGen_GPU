@@ -1,0 +1,197 @@
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeUserPresets.json
+
+# Qt generated files
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# C++ compiled files
+*.o
+*.obj
+*.lib
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.idb
+
+# Qt runtime files
+*.qm
+*.qmlc
+
+# Debug and Release directories
+Debug/
+Release/
+debug/
+release/
+bin/
+obj/
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sdf
+*.suo
+*.opensdf
+*.tlog
+*.lastbuildstate
+*.ipch
+*.aps
+*.ncb
+*.opt
+*.plg
+*.sbr
+*.sdf
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+qrc_*.h
+*.orig
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+*.out
+*.err
+
+# Reports and documentation generated during build
+GalaxyGen_GPU_*_Report.md
+GalaxyGen_GPU_*_Отчет_*.md
+*_Compilation_Report.md
+*_Отчет_*.md
+
+# Auto-generated files
+*.gchch
+*.h
+*.p.gch
+*.h.pch
+*.h.bc
+
+# CMake build directories (common names)
+build/
+build_temp/
+build-debug/
+build-release/
+builds/
+cmake-build/
+cmake_build/
+cmake-debug/
+cmake-release/
+CMakeBuild/
+
+# Compiler specific files
+*.s
+*.i*86
+*.x86_64
+*.hex
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# CMake external projects
+_install/
+dist/
+_install
+dist
+
+# Qt specific build artifacts
+*.qmlc
+*.jsc
+Makefile.*
+*-build-*/
+
+# Dependency directories (if using vcpkg or similar)
+vcpkg_installed/
+conanbuildinfo/
+conaninfo.txt
+
+# Documentation generated files
+*.dox
+*.tag
+docs/_build/
+
+# Archive files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.zip
+*.tar.gz
+
+# System files
+*.sys
+*.dmp
+*.stackdump
+
+# CMake build system
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CMakeUserPresets.json
+
+# Qt build artifacts
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Qt Creator project files
+*.pro.user
+*.pro.user.*
+
+# Application specific
+GalaxySimulator/
+GalaxySimulator.exe
+GalaxySimulator.pdb
